@@ -1,0 +1,181 @@
+[
+    {
+        "model": "taller.cliente",
+        "pk": 1,
+        "fields": {
+            "rut": "17345678-6",
+            "nombre": "Javiera Soto Medina",
+            "correo": "javiera.soto@correo.cl",
+            "telefono": "+56991112233"
+        }
+    },
+    {
+        "model": "taller.cliente",
+        "pk": 2,
+        "fields": {
+            "rut": "16234567-2",
+            "nombre": "Matías Fuentes Araya",
+            "correo": "matias.fuentes@correo.cl",
+            "telefono": "+56982223344"
+        }
+    },
+    {
+        "model": "taller.cliente",
+        "pk": 3,
+        "fields": {
+            "rut": "19876543-0",
+            "nombre": "Antonia Vidal Reyes",
+            "correo": "antonia.vidal@correo.cl",
+            "telefono": "+56973334455"
+        }
+    },
+    {
+        "model": "taller.categoriaservicio",
+        "pk": 1,
+        "fields": {
+            "nombre": "Cambio de neumáticos",
+            "descripcion": "Montaje, balanceo y rotación de neumáticos.",
+            "activa": true
+        }
+    },
+    {
+        "model": "taller.categoriaservicio",
+        "pk": 2,
+        "fields": {
+            "nombre": "Diagnóstico eléctrico",
+            "descripcion": "Revisión de batería, alternador, luces y sensores.",
+            "activa": true
+        }
+    },
+    {
+        "model": "taller.categoriaservicio",
+        "pk": 3,
+        "fields": {
+            "nombre": "Lavado de motor",
+            "descripcion": "Limpieza del compartimiento del motor. Servicio suspendido.",
+            "activa": false
+        }
+    },
+    {
+        "model": "taller.vehiculo",
+        "pk": 1,
+        "fields": {
+            "patente": "LKJH12",
+            "marca": "Hyundai",
+            "modelo": "Tucson",
+            "anio": 2021,
+            "propietario": 1
+        }
+    },
+    {
+        "model": "taller.vehiculo",
+        "pk": 2,
+        "fields": {
+            "patente": "PRSW34",
+            "marca": "Mazda",
+            "modelo": "CX-5",
+            "anio": 2019,
+            "propietario": 2
+        }
+    },
+    {
+        "model": "taller.vehiculo",
+        "pk": 3,
+        "fields": {
+            "patente": "FGTY56",
+            "marca": "Renault",
+            "modelo": "Duster",
+            "anio": 2017,
+            "propietario": 3
+        }
+    },
+    {
+        "model": "taller.vehiculo",
+        "pk": 4,
+        "fields": {
+            "patente": "ZXCV78",
+            "marca": "Chevrolet",
+            "modelo": "Spark",
+            "anio": 2015,
+            "propietario": 1
+        }
+    },
+    {
+        "model": "taller.ordentrabajo",
+        "pk": 1,
+        "fields": {
+            "folio": "OT-1001",
+            "vehiculo": 1,
+            "categoria": 1,
+            "diagnostico": "Cliente solicita cambio de los cuatro neumáticos.",
+            "costo_total": "240000.00",
+            "estado": "INGRESADA",
+            "fecha_creacion": "2026-12-07T12:30:00Z"
+        }
+    },
+    {
+        "model": "taller.ordentrabajo",
+        "pk": 2,
+        "fields": {
+            "folio": "OT-1002",
+            "vehiculo": 2,
+            "categoria": 2,
+            "diagnostico": "Luz de batería encendida en el tablero.",
+            "costo_total": "35000.00",
+            "estado": "INGRESADA",
+            "fecha_creacion": "2026-12-08T13:15:00Z"
+        }
+    },
+    {
+        "model": "taller.ordentrabajo",
+        "pk": 3,
+        "fields": {
+            "folio": "OT-1003",
+            "vehiculo": 3,
+            "categoria": 2,
+            "diagnostico": "Falla intermitente en el alternador, se revisa el sistema de carga.",
+            "costo_total": "120000.00",
+            "estado": "EN_REPARACION",
+            "fecha_creacion": "2026-12-09T14:00:00Z"
+        }
+    },
+    {
+        "model": "taller.ordentrabajo",
+        "pk": 4,
+        "fields": {
+            "folio": "OT-1004",
+            "vehiculo": 4,
+            "categoria": 1,
+            "diagnostico": "Neumático trasero con desgaste irregular, se revisa alineación.",
+            "costo_total": "60000.00",
+            "estado": "EN_REPARACION",
+            "fecha_creacion": "2026-12-10T15:45:00Z"
+        }
+    },
+    {
+        "model": "taller.ordentrabajo",
+        "pk": 5,
+        "fields": {
+            "folio": "OT-1005",
+            "vehiculo": 1,
+            "categoria": 2,
+            "diagnostico": "Se reemplazó la batería y se verificó el sistema de carga sin fallas.",
+            "costo_total": "89990.00",
+            "estado": "FINALIZADA",
+            "fecha_creacion": "2026-12-11T16:20:00Z"
+        }
+    },
+    {
+        "model": "taller.ordentrabajo",
+        "pk": 6,
+        "fields": {
+            "folio": "OT-1006",
+            "vehiculo": 2,
+            "categoria": 1,
+            "diagnostico": "Se instalaron dos neumáticos nuevos y se balancearon las cuatro ruedas.",
+            "costo_total": "150000.00",
+            "estado": "FINALIZADA",
+            "fecha_creacion": "2026-12-12T17:10:00Z"
+        }
+    }
+]
